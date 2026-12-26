@@ -21,7 +21,6 @@
 - Rótulo real = `estrato` de `data/divisao.csv`; nada reetiquetado à mão.
 - Números na tela: vírgula decimal; escore, τ e sinais com 3 casas; tempos em ms inteiros.
 - Nenhum tempo medido pela interface vai para README, PR ou monografia.
-- Commits só de código sem trailer; com documentação, com `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 
 ## Review Focus
 
@@ -165,7 +164,7 @@ Vermelho/verde só no veredito, sempre com ícone e texto; fonte grande no vered
 - [ ] Rodar com os dados reais (comando da seção 11 do desenho, com os índices e raízes de `Downloads`).
 - [ ] Montar a proposta dos 12 pelos critérios da seção 6.1 do desenho, só com candidatos de `concorda == true`, e **mostrar ao Lucas** (folhas de contato + tabela com tipo, veredito, escore e nota). Esperar a aprovação.
 - [ ] Gravar `config/exemplos_interface.json` (`{"exemplos": [{"dataset", "id", "grupo", "titulo", "nota"}], "urls_sugeridas": []}`) com os aprovados; conferir na interface que os 12 aparecem disponíveis e dão o veredito de `candidatos.json`.
-- [ ] Commit (com trailer): `Exemplos da interface: 8 acertos e 4 erros do conjunto de teste`.
+- [ ] Commit: `Exemplos da interface: 8 acertos e 4 erros do conjunto de teste`.
 
 ### Task 8: URLs sugeridas
 
@@ -173,13 +172,13 @@ Vermelho/verde só no veredito, sempre com ícone e texto; fonte grande no vered
 
 - [ ] Pela interface, analisar cada candidata da seção 7.3 do desenho (`login.live.com`, `netflix.com/login`, `login.yahoo.com`, `dropbox.com/login`, `linkedin.com/login`, `itau.com.br`, este com `pt-BR`), uma por vez, com o domínio real e com `https://<marca>-verificacao.test/`.
 - [ ] Entram só as que dão legítima no domínio real e phishing da marca certa no simulado; anotar as que saíram e por quê (para o PR).
-- [ ] Commit (com trailer): `Interface: URLs sugeridas conferidas`.
+- [ ] Commit: `Interface: URLs sugeridas conferidas`.
 
 ### Task 9: README, revisão e PR
 
 **Files:** Modify `README.md` (passo 7), `docs/especificacoes/2026-11-22-interface.md` (seção de resultados da implementação: exemplos escolhidos, URLs que ficaram, desvios do desenho, se houver).
 
-- [ ] README: passo 7 com os dois comandos da seção 11 do desenho e o que a tela mostra; commit (com trailer).
+- [ ] README: passo 7 com os dois comandos da seção 11 do desenho e o que a tela mostra; commit.
 - [ ] Revisão independente da branch inteira (subagente) contra o desenho e este plano; corrigir os achados importantes; listar os menores ao Lucas.
 - [ ] Verificação completa: suíte inteira; interface aberta com os 12 exemplos e as URLs sugeridas (real e simulado); capturas de tela para o PR.
 - [ ] `git push -u origin interface` e `gh pr create --base main` (PR #10), descrição em tom de documentação, sem a linha "Generated with Claude Code".

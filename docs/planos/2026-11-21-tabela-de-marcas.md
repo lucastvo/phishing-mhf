@@ -19,7 +19,7 @@
 - `tldextract` sempre com `suffix_list_urls=()`, para usar a lista embutida (reproduzível e offline).
 - As 6 decisões do spec §2 são do Lucas: **não mudar** sem perguntar.
 - **Avisar o Lucas antes de começar a Task 1** (ele troca o modelo/esforço para a implementação).
-- Commits com a identidade do Lucas (configurada no git) e o trailer `Co-Authored-By: Claude …`. Nunca commitar `CLAUDE.md`, `data/` ou `*.csv`.
+- Commits com a identidade do Lucas (configurada no git). Nunca commitar `CLAUDE.md`, `data/` ou `*.csv`.
 - Branch `marcas` (a partir de `templates`). O PR usa `templates` como base.
 
 ## Foco da revisão
