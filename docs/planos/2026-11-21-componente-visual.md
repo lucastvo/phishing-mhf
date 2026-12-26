@@ -18,7 +18,7 @@
 - Pesos em `data/torch` (`TORCH_HOME`); nunca em `~/.cache` (acesso negado na máquina do Lucas).
 - As decisões marcadas como [decidido] no spec são do Lucas: **não mudar** sem perguntar.
 - **Avisar o Lucas antes da Task 1** e esperar o "pode codar".
-- Trailer `Co-Authored-By: Claude …` **só** em commits que não sejam só de código (docs, config, plano de templates). Nunca commitar `CLAUDE.md`, `data/`, `*.csv`, `*.npy`.
+- Nunca commitar `CLAUDE.md`, `data/`, `*.csv`, `*.npy`.
 - Descrições de PR em tom de documentação, sem perguntas ao Lucas e sem a linha "Generated with Claude Code". O PR 2 traz a justificativa do tamanho de tela (spec §4), a pedido do Lucas.
 - PR 1 na branch `templates-1920` (já tem o spec). PR 2 na branch `visual`, criada da `main` depois do merge do PR 1.
 
@@ -56,7 +56,7 @@
   - `test_mescla_herda_extras_so_no_mesmo_snapshot`;
   - `test_marcar_extra_recusa_resolucao_desconhecida`.
 - [ ] Implementar e rodar a suíte.
-- [ ] Commit (só código, sem trailer).
+- [ ] Commit.
 
 ### Task 2: subcomandos no script
 
@@ -70,14 +70,14 @@
 - `revisar --resolucao 1920x1080`: grade só dessa resolução, com o estado da aprovação extra. Arquivo `revisao_1920x1080.html`.
 - `aprovar`/`rejeitar --resolucao 1920x1080`: usam `marcar_aprovacao_extra` com o `data_captura` do `extra_<r>.json`, só se for do mesmo snapshot.
 - [ ] Teste de fumaça do parser (os subcomandos e opções existem); o resto é verificado na Task 3.
-- [ ] Commit (só código, sem trailer). README em commit separado, com trailer.
+- [ ] Commit. README em commit separado.
 
 ### Task 3: captura, revisão e PR 1
 
 - [ ] `capturar-extra` nas 191 entradas aprovadas, em segundo plano. Repetir só as falhas transitórias (`--so`).
 - [ ] Folhas de contato das miniaturas de 1920×1080. Propor aprovar/rejeitar por grupo, **mostrar a proposta ao Lucas** e registrar depois do ok dele.
 - [ ] Conferir: `entradas_aprovadas` continua com 191 e `templates_aprovados` = 2×191 + aprovadas em 1920.
-- [ ] Commit do plano (`config/templates_snapshots.json`, com trailer), push e PR 1 com a contagem por marca e resolução.
+- [ ] Commit do plano (`config/templates_snapshots.json`), push e PR 1 com a contagem por marca e resolução.
 
 ---
 
@@ -101,7 +101,7 @@
   - `test_primeira_dobra_imagem_menor`;
   - `test_phash_tamanhos_e_identidade` (64 → 16 hex, 256 → 64 hex; mesma imagem → 1.0);
   - `test_png_truncado_abre`.
-- [ ] Implementar, suíte verde, commit (sem trailer).
+- [ ] Implementar, suíte verde, commit.
 
 ### Task 5: `Embedder`
 
@@ -119,7 +119,7 @@
   - `test_embedding_dimensao_e_norma`;
   - `test_embedding_deterministico`;
   - `test_modelo_desconhecido` (ValueError).
-- [ ] Implementar, suíte verde, commit (sem trailer).
+- [ ] Implementar, suíte verde, commit.
 
 ### Task 6: `scripts/extrair_visual.py`
 
@@ -134,11 +134,11 @@
 - **Tempos por imagem, uma de cada vez:** abrir+dobra, pHash, embedding Small e embedding Large. Resumo com mediana e p95 no fim.
 - Define `TORCH_HOME=data/torch` se não estiver definido.
 - [ ] Teste com 3 imagens sintéticas e uma ausente, usando `Embedder(pesos=False)` via mock: alinhamento JSONL × `.npy` e o erro registrado.
-- [ ] Commit (sem trailer).
+- [ ] Commit.
 
 ### Task 7: rodada completa e PR 2
 
 - [ ] Extração nos três datasets e nos templates, em segundo plano. Relatar os tempos (mediana e p95 por etapa) e os erros.
 - [ ] Sanidade: distância de pHash e cosseno entre os pares do mesmo template e de marcas diferentes, por classe de tela. Pode repetir a tabela do spec §4 com o embedding.
-- [ ] README (passo 3) e notas para a monografia (2.4.3 e 2.6), com trailer.
+- [ ] README (passo 3) e notas para a monografia (2.4.3 e 2.6).
 - [ ] Revisão independente do código, correções com TDD, push, PR 2 com a justificativa do tamanho de tela.

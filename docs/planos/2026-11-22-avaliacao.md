@@ -18,7 +18,6 @@
 - Datas: template do Wayback = timestamp; ao vivo = 2026-11-21; amostra do Phishpedia = data no nome da pasta; corte das legítimas no E4b = 2020-10-31.
 - Tabelas LaTeX: booktabs, vírgula decimal, "—" para valor ausente.
 - Cada execução de `avaliar.py` acrescenta uma linha a `data/avaliacao/registro.jsonl`.
-- Commits só de código sem trailer; com documentação, com `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 
 ## Review Focus
 

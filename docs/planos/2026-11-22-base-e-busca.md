@@ -19,7 +19,6 @@
 - Tabela: distâncias de Hamming em inteiros (h64 `uint8`, h256 `uint16`), similaridades em `float16`, s ausente = NaN.
 - Ler a base e a tabela confere que o JSONL e cada `.npy` têm o mesmo número de linhas.
 - Testes sem rede e sem dados reais (`python -m unittest discover -s tests`); nomes e mensagens em português.
-- Commits só de código sem trailer; commits com documentação levam `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 
 ## Review Focus
 
@@ -62,7 +61,7 @@
 
 - [ ] **Step 5: `scripts/construir_base.py`** — argumentos `--plano config/templates_snapshots.json --raiz-templates data/templates --visual data/visual_templates --marcas config/marcas.json --saida data/base`. Confere o alinhamento da saída visual (JSONL × `.npy`) antes de construir. `base_meta.json`: data, itens por classe, itens por entidade, templates sem s, versões de numpy e lxml. Imprime o resumo.
 
-- [ ] **Step 6: commit** (código, sem trailer): `Base de templates: construção, gravação e leitura`.
+- [ ] **Step 6: commit**: `Base de templates: construção, gravação e leitura`.
 
 ### Task 2: busca
 
@@ -143,4 +142,4 @@
 - [ ] **Step 2:** `python scripts/similaridades.py` nos três datasets, com o PC livre; conferir contagens por classe contra os JSONL visuais.
 - [ ] **Step 3:** `python scripts/medir_busca.py ...` com o PC livre.
 - [ ] **Step 4:** sanidade: o vizinho mais próximo por `cos_small` na tabela reproduz o top-1 de referência do desenho (§5.2: 21,8% / 57,4%).
-- [ ] **Step 5:** README (passo 4: comandos, saídas, tabela da medição) e desenho (números medidos); commit com trailer.
+- [ ] **Step 5:** README (passo 4: comandos, saídas, tabela da medição) e desenho (números medidos); commit.
